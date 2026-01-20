@@ -1,0 +1,256 @@
+{
+  "heading": "GSG4Math_Multiplication On Number Line And Multiples Of 10 and 100",
+  "topics": [
+    {
+        "heading": "Multiplication On Number Line And Multiples Of 10 and 100",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which multiplication does this number line represent?<br><img width='50%' src='./assests/images/question/19.png'>"
+    ],
+    "options": [
+      { "text": "4 × 6" },
+      { "text": "4 × 4" },
+      { "text": "4 + 6" },
+      { "text": "24 × 1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which multiplication does the number line represent?<br><img width='50%' src='./assests/images/question/20.png'>"
+    ],
+    "options": [
+      { "text": "5 × 5" },
+      { "text": "25 × 1" },
+      { "text": "5 + 5" },
+      { "text": "10 × 2" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which multiplication does the number line represent?<br><img width='50%' src='./assests/images/question/21.png'>"
+    ],
+    "options": [
+      { "text": "10 × 10" },
+      { "text": "10 × 2" },
+      { "text": "20 × 1" },
+      { "text": "10 + 2" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The number line starts at 0 and ends at 27. There are 3 equal jumps. What is the length of each jump?<br><img width='70%' src='./assests/images/question/22.png'><br>The length of each jump ______ steps"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "The number line starts at 0 and ends at 28. There are 4 equal jumps. What is the length of each jump?<br><img width='70%' src='./assests/images/question/24.png'><br>The length of each jump ______ steps"
+    ],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The number line starts at 0 and ends at 45. There are 5 equal jumps. What is the length of each jump?<br><img width='70%' src='./assests/images/question/26.png'><br>The length of each jump ______ steps"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which number line correctly shows 3 × 7?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/28.png" },
+      { "image": "./assests/images/option/29.png" },
+      { "image": "./assests/images/option/30.png" },
+      { "image": "./assests/images/option/37.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which number line correctly represents 5 × 8?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/31.png" },
+      { "image": "./assests/images/option/32.png" },
+      { "image": "./assests/images/option/33.png" },
+      { "image": "./assests/images/option/37.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which number line correctly shows 2 × 9?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/34.png" },
+      { "image": "./assests/images/option/35.png" },
+      { "image": "./assests/images/option/36.png" },
+      { "image": "./assests/images/option/37.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A number changes from 8 to 800.<br> Which multiplication explains this change?"
+    ],
+    "options": [
+      { "text": "8 × 10" },
+      { "text": "8 × 100" },
+      { "text": "8 × 1000" },
+      { "text": "8 × 1" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Which multiplication makes the biggest change to the value of 9?"
+    ],
+    "options": [
+      { "text": "9 × 1" },
+      { "text": "9 × 10" },
+      { "text": "9 × 100" },
+      { "text": "9 × 1000" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A number is multiplied by 1.<br> Which statement must be true?"
+    ],
+    "options": [
+      { "text": "The number becomes bigger" },
+      { "text": "The number becomes smaller" },
+      { "text": "The number stays the same" },
+      { "text": "The number becomes zero" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A number is multiplied by 0. Which statement must be true?"
+    ],
+    "options": [
+      { "text": "The number stays the same" },
+      { "text": "The number becomes zero" },
+      { "text": "The number becomes bigger" },
+      { "text": "The number moves one place left" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The multiplication is 7 × 4.<br> Which statement explains it correctly?"
+    ],
+    "options": [
+      { "text": "A) Adding 7 and 4" },
+      { "text": "B) 7 groups with 4 in each group" },
+      { "text": "C) 4 added 7 times" },
+      { "text": "Both B and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which multiplication matches this explanation?<br> There are 6 equal groups, with 3 items in each group."
+    ],
+    "options": [
+      { "text": "6 × 3" },
+      { "text": "3 × 6" },
+      { "text": "18 × 1" },
+      { "text": "6 + 3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Two students start with the same number.<br> Ben multiplies the number by 60.<br> Gilbert multiplies the number by 6, then by 100.<br> Which statement(s) are correct?"
+    ],
+    "options": [
+      { "text": "A) Both students always get the same result" },
+      { "text": "B) Ben’s method includes multiplying by 100" },
+      { "text": "C) Gilbert’s method includes multiplying by 100" },
+      { "text": "Option A and B both" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Two students start with the same number.<BR> Lawrence multiplies the number by 90.<BR> Jonathan multiplies the number by 30, then by 3. <BR>Which statement(s) are correct?"
+    ],
+    "options": [
+      { "text": "Both students always get different results" },
+      { "text": "Lawrence’s method includes multiplying by 100" },
+      { "text": "Jonathan’s method includes multiplying by 27" },
+      { "text": "None of the above" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Two students start with the same non-zero number.<BR> Noah multiplies the number by 10, then multiplies the result by 0.<BR> Oscar multiplies the number by 0, then multiplies the result by 100.<BR> Which statement is correct?"
+    ],
+    "options": [
+      { "text": "A) Both students always get the same result" },
+      { "text": "B) Noah’s method includes multiplying by 100" },
+      { "text": "C) Oscar’s second multiplication changes the value" },
+      { "text": "Option A and B both" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Three students start with the same number.<br> Paul multiplies the number by 90.<br> Peter skip-counts the number by 9, then multiplies the result by 10.<br> Philip multiplies the number by 100, then multiplies by 1.<br> Which statement is correct?"
+    ],
+    "options": [
+      { "text": "A) Paul and Peter always get the same result" },
+      { "text": "B) Peter and Philip always get the same result" },
+      { "text": "C) Philip’s second multiplication changes the value" },
+      { "text": "Option A and B both" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Three students start with the same number. <br>Simon multiplies the number by 180.<br> Victor skip-counts the number by 9, then multiplies the result by 20.<br> William multiplies the number by 90, then by 2.<br> Which statement is correct?"
+    ],
+    "options": [
+      { "text": "A) Simon and Victor always get the same result" },
+      { "text": "B) Simon and William always get the same result" },
+      { "text": "C) Victor’s method includes multiplying by 100" },
+      { "text": "Option A and B both" }
+    ],
+    "answer": 3
+  }
+]
+
+      }
+  ]
+}
